@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>复刻工坊 · 首页（设计稿）</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><i></i>复刻工坊</div>
+  <div class="spacer"></div>
+  <div class="spend">今天已花 <b class="tc">18.40 元</b> / 上限 100 元</div>
+  <a class="nav on" href="#">项目</a>
+  <a class="nav" href="#">模型设置</a>
+</header>
+
+<main class="home">
+  <h1>今天复刻哪条？</h1>
+  <div class="entries">
+    <section class="panel entry">
+      <h2>复刻一条爆款</h2>
+      <p>丢进一条视频，自动拆成镜头、找出它火的原因。然后换人、换场景、改台词，生成你自己的版本。</p>
+      <div class="drop">
+        <div>
+          <div class="strip"><div class="frame f-street"></div><div class="frame f-door"></div><div class="frame f-cake"></div><div class="frame f-room"></div><div class="frame f-phone"></div></div>
+          <div class="big">把视频拖到这里</div>
+          <div class="muted">或 <button class="btn sm">选择文件</button>　mp4、mov，建议 3 分钟以内</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel entry">
+      <h2>从一句话开始</h2>
+      <p>没有参考视频也行。写一句想法或贴一段剧本，自动写分镜、定人物和场景。</p>
+      <textarea class="textarea" style="min-height:150px">合租的室友总是偷吃我的零食，我决定在蛋糕里放芥末整他，结果那天是他的生日……</textarea>
+      <div class="opts"><span class="lbl">时长</span><span class="chip">15 秒</span><span class="chip on">30 秒</span><span class="chip">60 秒</span></div>
+      <div class="opts"><span class="lbl">画面</span><span class="chip on">竖屏 9:16</span><span class="chip">横屏 16:9</span><span class="chip">方形 1:1</span></div>
+      <div class="opts"><span class="lbl">风格</span><input class="input" style="flex:1" placeholder="可不填，比如：写实、电影感、日系清新"></div>
+      <div><button class="btn go">写分镜</button></div>
+    </section>
+  </div>
+
+  <section class="recent">
+    <div class="caption"><h2>最近的项目</h2><span class="muted small">共 5 个</span></div>
+    <div class="rows">
+      <div class="panel row"><div class="frame f-cake"></div><div><div class="t">下班回家的惊喜</div><div class="muted small">8 个镜头 · 31.5 秒</div></div><span class="badge">复刻</span><div><div class="bar"><i style="width:37%"></i></div><div class="muted small" style="margin-top:4px">已生成 3 / 8，1 个生成中</div></div><span class="muted small">10 分钟前</span></div>
+      <div class="panel row"><div class="frame f-night"></div><div><div class="t">芥末蛋糕</div><div class="muted small">9 个镜头 · 30 秒</div></div><span class="badge">原创</span><div><div class="bar"><i style="width:100%"></i></div><div class="muted small" style="margin-top:4px">成片已导出</div></div><span class="muted small">昨天</span></div>
+      <div class="panel row"><div class="frame f-street"></div><div><div class="t">未命名复刻</div><div class="muted small">正在拆解…</div></div><span class="badge">复刻</span><div><div class="bar"><i style="width:60%;background:var(--busy)"></i></div><div class="muted small" style="margin-top:4px">看懂画面 5 / 8</div></div><span class="muted small">刚刚</span></div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

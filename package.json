@@ -1,0 +1,13 @@
+{
+  "name": "remake-studio",
+  "version": "0.1.2",
+  "private": true,
+  "description": "复刻工坊：爆款视频拆解、换人换景复刻、一句话原创出片的本地工作台",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "dev": "node --watch server/index.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  }
+}

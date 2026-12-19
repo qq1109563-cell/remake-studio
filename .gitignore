@@ -1,0 +1,9 @@
+node_modules/
+web/node_modules/
+web/dist/
+data/
+bin/*.exe
+*.log
+design/shots/
+design/v2/*.png
+release/

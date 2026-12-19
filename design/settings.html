@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>复刻工坊 · 模型设置（设计稿）</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><i></i>复刻工坊</div>
+  <div class="spacer"></div>
+  <div class="spend">今天已花 <b class="tc">18.40 元</b> / 上限 100 元</div>
+  <a class="nav" href="#">项目</a>
+  <a class="nav on" href="#">模型设置</a>
+</header>
+
+<main class="settings">
+  <div><h1>模型设置</h1><p class="muted" style="margin:4px 0 0">每一步用哪个模型，你自己选。换厂商只改这里，不用动别的。</p></div>
+
+  <section class="panel slots">
+    <div class="slot"><div class="name">看懂画面</div><div class="hint">拆解时看每个镜头，写出景别、运镜、动作</div><select class="select"><option>火山方舟 · 豆包视觉</option></select><div class="res"><span class="dot ok"></span>连接正常</div></div>
+    <div class="slot"><div class="name">写和改</div><div class="hint">分析爆款、写原创剧本、聊天助手</div><select class="select"><option>DeepSeek · deepseek-chat</option></select><div class="res"><span class="dot ok"></span>连接正常</div></div>
+    <div class="slot"><div class="name">出图</div><div class="hint">新角色的定妆照、新场景图</div><select class="select"><option>即梦（本机登录）· 图片 5.0</option></select><div class="res"><span class="dot ok"></span>已登录</div></div>
+    <div class="slot"><div class="name">出视频</div><div class="hint">生成每个镜头<br>能用原片做参考的模型复刻最像</div><select class="select"><option>即梦（本机登录）· Seedance 2.5</option></select><div class="res"><span class="dot ok"></span>能用原片参考</div></div>
+    <div class="slot"><div class="name">听台词</div><div class="hint">把原片台词转成文字，可以不接</div><select class="select"><option>即梦（本机登录）· 转写</option></select><div class="res"><span class="dot ok"></span>已登录</div></div>
+  </section>
+
+  <div class="caption"><h2>已接入</h2><button class="btn go">＋ 接入新模型</button></div>
+  <section class="provs">
+    <div class="panel prov">
+      <div class="hd"><h3>即梦（本机登录）</h3><span class="small"><span class="dot ok"></span> 已登录</span></div>
+      <div class="kv"><span>账号</span><span>创作者 a***9</span><span>空间</span><span>个人空间</span><span>积分</span><span class="tc">余 12,480</span></div>
+      <div class="models"><span>Seedance 2.5</span><span>Seedance 2.5 Flash</span><span>可灵 4.0</span><span>图片 5.0</span></div>
+      <div class="acts"><button class="btn sm">切换账号</button><button class="btn sm ghost">退出登录</button></div>
+    </div>
+    <div class="panel prov">
+      <div class="hd"><h3>火山方舟</h3><span class="small"><span class="dot ok"></span> 连接正常</span></div>
+      <div class="kv"><span>地址</span><span>ark.cn-beijing.volces.com</span><span>Key</span><span>••••3f9a</span></div>
+      <div class="models"><span>豆包视觉 · 每次 0.02 元</span><span>Seedream · 每张 0.2 元</span><span>Seedance · 每秒 0.8 元</span></div>
+      <div class="acts"><button class="btn sm">编辑</button><button class="btn sm">测试连接</button></div>
+    </div>
+    <div class="panel prov">
+      <div class="hd"><h3>DeepSeek</h3><span class="small"><span class="dot ok"></span> 连接正常</span></div>
+      <div class="kv"><span>类型</span><span>OpenAI 兼容接口</span><span>Key</span><span>••••a1c0</span></div>
+      <div class="models"><span>deepseek-chat</span></div>
+      <div class="acts"><button class="btn sm">编辑</button><button class="btn sm">测试连接</button></div>
+    </div>
+    <div class="panel prov">
+      <div class="hd"><h3>某中转站视频</h3><span class="small"><span class="dot idle"></span> 没测试</span></div>
+      <div class="kv"><span>类型</span><span>自定义视频接口</span><span>Key</span><span>••••77de</span></div>
+      <div class="models"><span>kling-v3 · 每秒 0.5 元</span></div>
+      <div class="acts"><button class="btn sm">编辑</button><button class="btn sm">测试连接</button></div>
+    </div>
+    <div class="panel prov">
+      <div class="hd"><h3>模拟模型</h3><span class="small"><span class="dot ok"></span> 不花钱</span></div>
+      <p class="muted small" style="margin:0">用占位图和占位视频把流程跑通，演示和培训用。</p>
+    </div>
+    <div class="panel prov add"><div style="text-align:center"><div style="font-size:22px">＋</div>接入新模型<div class="muted small">火山方舟 · OpenAI 兼容 · 即梦 · 自定义接口</div></div></div>
+  </section>
+
+  <section class="panel budget">
+    <div><h3>每天最多花</h3><div class="muted small">到了上限就不能再生成，第二天自动恢复</div></div>
+    <input class="input tc" value="100"><span>元</span>
+    <div style="flex:1"></div>
+    <div class="muted small">即梦按积分计，单独显示，不算进这个上限</div>
+  </section>
+</main>
+</body>
+</html>

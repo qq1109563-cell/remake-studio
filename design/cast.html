@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>复刻工坊 · 人物与场景（设计稿）</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><i></i>复刻工坊</div>
+  <div class="crumb">项目 / <b>下班回家的惊喜（复刻）</b></div>
+  <div class="spacer"></div>
+  <div class="spend">今天已花 <b class="tc">18.40 元</b> / 上限 100 元</div>
+  <a class="nav on" href="#">项目</a>
+  <a class="nav" href="#">模型设置</a>
+</header>
+
+<div class="ws">
+  <nav class="steps">
+    <div class="step done"><span class="n">✓</span>拆解报告</div><span class="sep"></span>
+    <div class="step on"><span class="n">2</span>人物与场景</div><span class="sep"></span>
+    <div class="step"><span class="n">3</span>镜头</div><span class="sep"></span>
+    <div class="step"><span class="n">4</span>成片</div>
+    <div class="spacer"></div>
+    <button class="btn go">改好了，去看镜头</button>
+  </nav>
+
+  <div class="ws-body" style="grid-template-columns:1fr 340px">
+    <main class="swap">
+      <div>
+        <h2>人物</h2>
+        <p class="muted" style="margin:4px 0 0">左边是原片里的人，右边是你要换成的人。只改文字也行，传一张照片或生成一张定妆照会更稳定。</p>
+      </div>
+      <div class="swap-grid">
+        <div class="panel swap-card">
+          <div class="frame f-room"></div><div class="arrow">→</div><div class="frame f-dorm"></div>
+          <div class="info">
+            <div><b>女主</b> → <input class="input" style="width:120px;display:inline-block;padding:3px 8px" value="阿杰"></div>
+            <div class="was">原片：二十五岁，长卷发，米色风衣</div>
+            <textarea class="textarea" style="min-height:54px">十九岁，寸头，灰色连帽卫衣，牛仔裤，运动鞋</textarea>
+            <div class="where">出现在镜头 1、2、3、4、6、8</div>
+            <div class="acts"><button class="btn sm">上传照片</button><button class="btn sm">生成定妆照 · 约 6 积分</button></div>
+          </div>
+        </div>
+        <div class="panel swap-card">
+          <div class="frame f-phone"></div><div class="arrow">→</div><div class="frame pending"><div class="state">还没定</div></div>
+          <div class="info">
+            <div><b>妈妈（视频通话里）</b> → <input class="input" style="width:120px;display:inline-block;padding:3px 8px" placeholder="新名字"></div>
+            <div class="was">原片：五十多岁，短发，深红色毛衣</div>
+            <textarea class="textarea" style="min-height:54px">五十多岁，短发，深红色毛衣</textarea>
+            <div class="where">出现在镜头 5</div>
+            <div class="acts"><button class="btn sm">上传照片</button><button class="btn sm">生成定妆照 · 约 6 积分</button></div>
+          </div>
+        </div>
+      </div>
+
+      <div><h2>场景</h2></div>
+      <div class="swap-grid one">
+        <div class="panel swap-card scene">
+          <div class="frame f-room"></div><div class="arrow">→</div><div class="frame f-dorm"></div>
+          <div class="info">
+            <div><b>出租屋客厅</b> → 男生宿舍</div>
+            <textarea class="textarea" style="min-height:54px">大学男生宿舍，上下铺，书桌靠窗，晚上，只开一盏台灯</textarea>
+            <div class="where">镜头 2、3、4、6</div>
+            <div class="acts"><button class="btn sm">上传图片</button><button class="btn sm">生成场景图</button></div>
+          </div>
+        </div>
+        <div class="panel swap-card scene">
+          <div class="frame f-street"></div><div class="arrow">→</div><div class="frame f-night"></div>
+          <div class="info">
+            <div><b>下班路上</b> → 校园夜路</div>
+            <textarea class="textarea" style="min-height:54px">大学校园里的林荫路，晚上，路灯，刚下过雨</textarea>
+            <div class="where">镜头 1、7</div>
+            <div class="acts"><button class="btn sm">上传图片</button><button class="btn sm">生成场景图</button></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <section class="assist">
+      <div class="hd"><h3>助手</h3><div class="muted small">打字说要怎么改，它帮你改好所有镜头</div></div>
+      <div class="msgs">
+        <div class="msg ai">拆解好了。这条视频靠<b>开头 3 秒的反常画面</b>抓人，镜头 3 是情绪最高点，建议保留它的近景和推镜。<br><br>想换成什么人、什么场景？直接告诉我。</div>
+        <div class="msg me">把女主换成大学男生，场景都改成男生宿舍</div>
+        <div class="msg ai">已改好人物和 2 个场景，镜头里的描述也跟着换了。左边可以再细调。</div>
+      </div>
+      <div class="say">
+        <div class="sugg"><span>换成古装</span><span>换成职场</span><span>人物改成两个男生</span></div>
+        <textarea class="textarea" placeholder="比如：妈妈换成奶奶"></textarea>
+        <div style="display:flex;justify-content:space-between;align-items:center"><span class="muted small">助手只改内容，不会自己花钱</span><button class="btn dark sm">发送</button></div>
+      </div>
+    </section>
+  </div>
+  <footer class="foot"><span class="muted small">改人物和场景不花钱；只有点“生成”才会花钱，每次都会先报价。</span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>复刻工坊 · 工作台（设计稿）</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><i></i>复刻工坊</div>
+  <div class="crumb">项目 / <b>下班回家的惊喜（复刻）</b></div>
+  <div class="spacer"></div>
+  <div class="spend">今天已花 <b class="tc">18.40 元</b> / 上限 100 元</div>
+  <a class="nav on" href="#">项目</a>
+  <a class="nav" href="#">模型设置</a>
+</header>
+
+<div class="ws">
+  <nav class="steps">
+    <div class="step done"><span class="n">✓</span>拆解报告</div><span class="sep"></span>
+    <div class="step done"><span class="n">✓</span>人物与场景</div><span class="sep"></span>
+    <div class="step on"><span class="n">3</span>镜头</div><span class="sep"></span>
+    <div class="step"><span class="n">4</span>成片</div>
+    <div class="spacer"></div>
+    <span class="muted small">原片 31.5 秒 · 8 个镜头 · 9:16</span>
+  </nav>
+
+  <div class="ws-body">
+    <!-- 左：镜头列表，原片 | 新片 -->
+    <aside class="shots">
+      <div class="head"><h3>镜头</h3><span class="muted small">原片 ｜ 新片</span></div>
+      <div class="shot"><div class="no">1</div><div class="frame f-street"></div><div class="frame f-night"><span class="tag">v1</span></div><div class="meta"><span class="tc">0:00.0</span><span class="tc">3.2 秒</span><span><span class="dot ok"></span> 已生成</span></div></div>
+      <div class="shot"><div class="no">2</div><div class="frame f-door"></div><div class="frame f-dorm2"><span class="tag">v1</span></div><div class="meta"><span class="tc">0:03.2</span><span class="tc">2.6 秒</span><span><span class="dot ok"></span> 已生成</span></div></div>
+      <div class="shot sel"><div class="no">3</div><div class="frame f-cake"></div><div class="frame f-dorm3"><span class="tag">v2</span></div><div class="meta"><span class="tc">0:05.8</span><span class="tc">3.4 秒</span><span><span class="dot ok"></span> 已生成</span></div></div>
+      <div class="shot"><div class="no">4</div><div class="frame f-room"></div><div class="frame pending busy"><div class="state">生成中<br>约 2 分钟</div></div><div class="meta"><span class="tc">0:09.2</span><span class="tc">4.1 秒</span><span><span class="dot busy"></span> 生成中</span></div></div>
+      <div class="shot"><div class="no">5</div><div class="frame f-phone"></div><div class="frame fail"><div class="state">失败<br>要重做</div></div><div class="meta"><span class="tc">0:13.3</span><span class="tc">3.0 秒</span><span><span class="dot bad"></span> 要重做</span></div></div>
+      <div class="shot"><div class="no">6</div><div class="frame f-room"></div><div class="frame pending"><div class="state">还没生成</div></div><div class="meta"><span class="tc">0:16.3</span><span class="tc">5.2 秒</span><span><span class="dot idle"></span> 待生成</span></div></div>
+      <div class="shot"><div class="no">7</div><div class="frame f-street"></div><div class="frame pending"><div class="state">还没生成</div></div><div class="meta"><span class="tc">0:21.5</span><span class="tc">4.6 秒</span><span><span class="dot idle"></span> 待生成</span></div></div>
+      <div class="shot"><div class="no">8</div><div class="frame f-cake"></div><div class="frame pending"><div class="state">还没生成</div></div><div class="meta"><span class="tc">0:26.1</span><span class="tc">5.4 秒</span><span><span class="dot idle"></span> 待生成</span></div></div>
+    </aside>
+
+    <!-- 中：当前镜头 -->
+    <main class="detail">
+      <div class="hd"><h2>镜头 3</h2><span class="purpose">情绪高点</span><span class="muted small tc">0:05.8 – 0:09.2 · 3.4 秒</span></div>
+
+      <div class="players">
+        <div class="player">
+          <div class="cap"><span>原片</span><span class="muted">只学运镜和动作</span></div>
+          <div class="frame f-cake"></div>
+          <div class="ctl"><button class="btn sm">▶ 播放</button></div>
+        </div>
+        <div class="player">
+          <div class="cap"><span>新镜头</span><span class="muted">即梦 Seedance 2.5 · 720p</span></div>
+          <div class="frame f-dorm3"></div>
+          <div class="versions"><span>第 1 版</span><span class="on">第 2 版</span><span style="border:0;background:none" class="muted">点版本切换，选中的进成片</span></div>
+        </div>
+      </div>
+
+      <div class="fields">
+        <div class="field"><label>景别</label><select class="select"><option>近景</option></select></div>
+        <div class="field"><label>运镜</label><input class="input" value="缓慢推近"></div>
+        <div class="field"><label>场景</label><select class="select"><option>男生宿舍（原：出租屋客厅）</option></select></div>
+        <div class="field"><label>出场人物</label><div class="cast-chips"><span class="chip on">阿杰 ×</span><button class="btn sm ghost">＋ 加人物</button></div></div>
+        <div class="field wide"><label>画面里发生什么</label><textarea class="textarea">阿杰推开宿舍门，看到书桌上点着蜡烛的小蛋糕，愣在门口，眼眶慢慢红了</textarea></div>
+        <div class="field"><label>情绪</label><input class="input" value="惊讶转感动"></div>
+        <div class="field"><label>光线</label><input class="input" value="暖黄台灯，其余偏暗"></div>
+        <div class="field full"><label>台词</label><input class="input" value="谁……谁放的？"></div>
+      </div>
+
+      <div>
+        <div class="prompt-hd"><h3>给视频模型的提示词</h3><button class="btn sm ghost">手动改</button></div>
+        <div class="prompt">参考视频1的镜头运动、构图、节奏和人物动作重新拍这个镜头；人物和场景按下面描述换掉。
+图片1是阿杰。近景，缓慢推近。场景：男生宿舍，上下铺，书桌靠窗。
+人物：阿杰（十九岁，寸头，灰色连帽卫衣）。画面：阿杰推开宿舍门……</div>
+      </div>
+
+      <div class="acts">
+        <button class="btn go">重新生成这个镜头 <span class="cost">· 约 68 积分</span></button>
+        <button class="btn">只改提示词，先不生成</button>
+        <span class="note"><span class="dot ok"></span>这个模型能用原片做动作参考，复刻会更像</span>
+      </div>
+    </main>
+
+    <!-- 右：助手 -->
+    <section class="assist">
+      <div class="hd"><h3>助手</h3><div class="muted small">打字说要怎么改，它帮你改好所有镜头</div></div>
+      <div class="msgs">
+        <div class="msg me">把女主换成大学男生，场景都改成男生宿舍</div>
+        <div class="msg ai">准备改 4 处，确认后生效：
+          <div class="diff">
+            <div>角色「女主」外观：<del>二十五岁，长卷发，米色风衣</del> → <ins>十九岁，寸头，灰色连帽卫衣</ins></div>
+            <div>场景「客厅」：<del>出租屋客厅</del> → <ins>男生宿舍，上下铺</ins></div>
+            <div>镜头 3、5 的动作描述跟着改</div>
+          </div>
+          <div class="acts"><button class="btn sm go">应用这 4 处修改</button><button class="btn sm ghost">不要</button></div>
+        </div>
+        <div class="msg me">镜头 5 为什么失败了？</div>
+        <div class="msg ai">平台审核拦下了，原片这一镜有清晰的真人正脸。我把参考改成“只学运镜”，并去掉了原片截图，你点重做试试。</div>
+      </div>
+      <div class="say">
+        <div class="sugg"><span>换掉所有人物</span><span>风格改成日系清新</span><span>台词改得更口语</span></div>
+        <textarea class="textarea" placeholder="比如：结尾加一句反转台词"></textarea>
+        <div style="display:flex;justify-content:space-between;align-items:center"><span class="muted small">助手只改内容，不会自己花钱</span><button class="btn dark sm">发送</button></div>
+      </div>
+    </section>
+  </div>
+
+  <footer class="foot">
+    <span>已生成 <b class="tc">3 / 8</b> 个镜头</span>
+    <div class="bar"><i style="width:37.5%"></i></div>
+    <span class="muted small">1 个生成中 · 1 个要重做</span>
+    <div class="spacer"></div>
+    <button class="btn">生成剩下 4 个 <span class="cost">· 约 290 积分</span></button>
+    <button class="btn dark" disabled style="opacity:.5">合成成片</button>
+  </footer>
+</div>
+</body>
+</html>

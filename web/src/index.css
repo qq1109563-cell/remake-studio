@@ -1,0 +1,78 @@
+@import "tailwindcss";
+@import "@fontsource-variable/geist";
+
+@theme {
+  --font-sans: "Geist Variable", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+  --color-ink: #16181d;
+  --color-paper: #f4f4f6;
+  --color-ok: #23a26d;
+  --color-bad: #e5484d;
+  --color-busy: #3291ff;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "tnum" 0;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 面板：普通元素，不是玻璃（玻璃只给控件用） */
+.panel {
+  border-radius: 24px;
+  background: rgb(255 255 255 / 0.78);
+  border: 1px solid rgb(0 0 0 / 0.06);
+  backdrop-filter: blur(24px) saturate(1.4);
+  -webkit-backdrop-filter: blur(24px) saturate(1.4);
+}
+
+.field-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: rgb(22 24 29 / 0.8);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.textarea {
+  width: 100%;
+  resize: none;
+  border-radius: 20px;
+  background: #fff;
+  border: 1px solid rgb(0 0 0 / 0.08);
+  padding: 12px 16px;
+  font: inherit;
+  line-height: 1.65;
+  outline: none;
+}
+.textarea:focus-visible {
+  outline: 2px solid #3291ff;
+  outline-offset: 2px;
+}
+
+/* 接入模型弹窗：不改 liquid-glass 组件源码，在应用层约束最大高度与内部滚动，确保保存/取消始终可达 */
+.provider-dialog-pane {
+  max-height: min(88dvh, calc(100dvh - 2rem)) !important;
+  height: auto !important;
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+  }
+}
